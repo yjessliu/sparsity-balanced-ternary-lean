@@ -1,5 +1,7 @@
 # Cantor-measure Fourier coefficients and balanced-ternary digits: a Lean proof
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24876073.svg)](https://doi.org/10.5281/zenodo.24876073)
+
 This repository contains a complete Lean 4 + Mathlib proof of the following theorem.
 
 **Theorem.** For an integer n ≠ 0 let
