@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Cantor-measure Fourier coefficients and balanced-ternary digits: a Lean proof that W(n) <= C* 2^{-s(n)}"
+authors:
+  - family-names: Liu
+    given-names: Jess
+    affiliation: "CUNY Graduate Center"
+date-released: 2026-12-05
+license: Apache-2.0
