@@ -16,6 +16,11 @@ are 0 or 1. Let s(n) be the number of nonzero digits of n in balanced ternary (d
 The constant is sharp: equality holds at n = 2 (and n = ±2·3^k). The base 1/2 cannot be replaced by anything smaller.
 The proof uses no numerical approximations: its only numerical inputs are cos(π/3) = 1/2, cos²(π/4) = 1/2 and π < 4.
 
+**What Lean proves and what it does not.** Lean proves the bound W(n) ≤ C*·2^{−s(n)} for every n ≠ 0, and equality at
+n = 2 only (`Cstar_eq`, `sharp_at_two`). Three statements above are proved in the accompanying paper but are *not*
+formalized: equality at n = ±2·3^k, the fact that the base 1/2 cannot be made smaller, and the numerical value
+C* ≈ 0.5518628.
+
 ## The statement
 
 Everything the theorem depends on is in [`Sparsity/Statement.lean`](Sparsity/Statement.lean):
@@ -68,7 +73,7 @@ trust in the theorem rests on the Lean check above, which anyone can rerun.
 
 ## Author
 
-Jess Liu, CUNY Graduate Center.
+Jessica Liu, CUNY Graduate Center.
 
 ## License
 

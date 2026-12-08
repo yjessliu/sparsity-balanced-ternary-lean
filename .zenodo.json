@@ -1,7 +1,7 @@
 {
   "title": "Cantor-measure Fourier coefficients and balanced-ternary digits: a Lean proof that W(n) <= C* 2^{-s(n)}",
   "upload_type": "software",
-  "creators": [{"name": "Liu, Jess", "affiliation": "CUNY Graduate Center"}],
+  "creators": [{"name": "Liu, Jessica", "affiliation": "CUNY Graduate Center"}],
   "description": "Lean 4 + Mathlib proof that W(n) = prod_{k>=1} cos^2(pi n/3^k) <= C* 2^{-s(n)} for every integer n != 0, where s(n) is the number of nonzero balanced-ternary digits of n and C* = prod_{k>=1} cos^2(2 pi/3^{k+1}) ~ 0.5518628 (sharp, attained at n = 2). Use of generative AI: the theorem and proof were found by AI agents (Anthropic Claude) directed by the author, refereed by an AI agent, and formalized in Lean by an AI agent (December 2026); correctness rests on the Lean check (axioms: propext, Classical.choice, Quot.sound).",
   "license": "Apache-2.0",
   "keywords": ["Cantor measure", "Fourier coefficients", "balanced ternary", "Riesz product", "Lean 4", "formal verification"]
